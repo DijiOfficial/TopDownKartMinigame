@@ -621,7 +621,7 @@ MeshCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5179249323526541607}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: 4626d38252044743a2cfe6bf37ccbdd1, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -956,6 +956,7 @@ GameObject:
   - component: {fileID: -7455419755704396302}
   - component: {fileID: -3120848971192481802}
   - component: {fileID: 5810337164925561042}
+  - component: {fileID: 3826514790213648107}
   m_Layer: 0
   m_Name: PF_Kart
   m_TagString: Untagged
@@ -1214,6 +1215,30 @@ MonoBehaviour:
   _flippedTime: 1.5
   _maxSpeed: 3
   _liftHeight: 1
+--- !u!114 &3826514790213648107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9126114538632726649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b09e4b7f68fa46dfbf8d8e8a14bd9934, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Battlekart::Battlekart.ArcadeKartHandling
+  _acceleration: 14
+  _reverseAcceleration: 8
+  _brakeDeceleration: 25
+  _grip: 10
+  _handbrakeGrip: 2.5
+  _turnRate: 150
+  _handbrakeTurnMultiplier: 1.4
+  _speedForFullTurn: 6
+  _turnResponse: 12
+  _steerDeadzone: 0.1
+  _downforce: 10
+  _tiltDamping: 6
 --- !u!1001 &57442113390359561
 PrefabInstance:
   m_ObjectHideFlags: 0

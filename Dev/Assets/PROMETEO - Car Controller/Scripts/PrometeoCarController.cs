@@ -15,7 +15,7 @@ using Battlekart;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class PrometeoCarController : MonoBehaviour, ICarInputReceiver
+public class PrometeoCarController : MonoBehaviour, ICarInputReceiver, IKartDrive
 {
     //CAR SETUP
 
@@ -161,7 +161,9 @@ public class PrometeoCarController : MonoBehaviour, ICarInputReceiver
     bool hasInputOverride;
     IKartSpeedModifier[] speedModifiers = Array.Empty<IKartSpeedModifier>();
 
-    ICarInputSource ActiveInputSource => hasInputOverride ? inputOverride : inputSource;
+    public ICarInputSource ActiveInputSource => hasInputOverride ? inputOverride : inputSource;
+    public float TopSpeedKmh => GetEffectiveMaxSpeed();
+    public float ReverseTopSpeedKmh => maxReverseSpeed;
 
     public void OverrideInputSource(ICarInputSource source)
     {
